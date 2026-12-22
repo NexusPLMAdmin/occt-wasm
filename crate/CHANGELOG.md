@@ -1,5 +1,17 @@
 # Changelog
 
+## [8.8.0](https://github.com/andymai/occt-wasm/compare/crate-v8.7.0...crate-v8.8.0) (2026-12-22)
+
+
+### Features
+
+* **facade:** add threadGrooveWithTolerance to build a thread's groove within a tolerance ([#635](https://github.com/andymai/occt-wasm/issues/635)) ([25e6d44](https://github.com/andymai/occt-wasm/commit/25e6d44e8a5d5b876d4e83d0b50fa8f0fecbc552))
+
+
+### Bug Fixes
+
+* **crate:** require wasmtime 48.0.12 ([#637](https://github.com/andymai/occt-wasm/issues/637)) ([d5c250e](https://github.com/andymai/occt-wasm/commit/d5c250e9f3ae90b070baabd6a8ee0e5795bf589c))
+
 ## [8.7.0](https://github.com/andymai/occt-wasm/compare/crate-v8.6.1...crate-v8.7.0) (2026-12-15)
 
 
